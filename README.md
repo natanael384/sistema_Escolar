@@ -81,9 +81,9 @@ que poseen los campos.
 
 Lo aplicaría en sistema bancarios, de venta e inventarios,  escolares, hospitalario,  empleados y bibliotecario etc.. 
 
+---
 
-
-#### Integrante: Raymond Nathanael Martinez Mota
+### Integrante: Raymond Nathanael Martinez Mota
 
 
 

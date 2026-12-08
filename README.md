@@ -64,7 +64,7 @@ Este proyecto permite agregar, mostrar la información, Vender y reabastecer los
 
 ### ¿Qué diferencia hay entre la clase Producto y los objetos que creaste?
 
-La diferencia es que la clase producto se creó como un molde para desarrollar,la 
+La diferencia es que la clase producto se creó como un molde para desarrollar, las 
 acciones o métodos, campos y propiedades que va a tener mis objectos y 
 Los objectos son las instacia que parte de la clase producto se crearon para poder utilizar y ejecutar 
 los métodos, propiedades, método constructor de La clase producto para que se pueda ver el funcionamiento,

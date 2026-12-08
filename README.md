@@ -68,7 +68,7 @@ La diferencia es que la clase producto se creó como un molde para desarrollar, 
 acciones o métodos, campos y propiedades que va a tener mis objectos y 
 Los objectos son las instacia que parte de la clase producto se crearon para poder utilizar y ejecutar 
 los métodos, propiedades, método constructor de La clase producto para que se pueda ver el funcionamiento,
-de lo desarrollado en la clase.
+de lo desarrollado en la clase Producto.
 
 ### ¿Qué problema se evita al declarar los atributos como privados?
 

@@ -13,7 +13,7 @@ Este proyecto permite agregar, mostrar la información, Vender y reabastecer los
 ---
 
 ### Procesamiento:
-#### vender(N), reabastecer(n), Mostrar Cantidad()
+#### Las ventas, Los reabastecimientos y la validaciones.
 ---
 ### Salida
 #### Mostrar la información de los productos,  los resultado de las ventas y reabastecimiento, los resultado de la validaciones.
